@@ -273,13 +273,13 @@ Spawnable objects are restricted by map to objects that already exist in that ma
 <li><p><code class="docutils literal notranslate"><span class="pre">mod.MusicParams.Gauntlet_Amplitude</span></code>: Loudness of Gauntlet music events, represented as a multiplier. 0 is silent, 1 is the full default volume. This parameter is clamped from 0 to 3, so if you wanted, you can play the music at triple volume. Please be mindful of not blasting people’s ears out.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">mod.MusicParams.Radio_Channel</span></code>: Sets the channel from which you will be queueing tracks. There may be tracks whose genres don’t fit the labels below. You have access to the following channels (the BF Pro channel is not available through the Portal music system):</p>
 <ul>
-<li><p><code class="docutils literal notranslate"><span class="pre">0</span></code>: Hip Hop</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">1</span></code>: Rock</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">2</span></code>: BF Themes</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">3</span></code>: Reggaeton</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">0</span></code>: Eight Count Radio 93.9 (Hip Hop)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">1</span></code>: Bullet Rock 103.3 (Rock)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">2</span></code>: Legacy FM 94.2 (BF Themes)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">3</span></code>: The Vibe 95.6 (Reggaeton)</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">4</span></code>: Biome-specific (selected via <strong>Radio_Biome</strong>)</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">5</span></code>: Classical</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">6</span></code>: Pop</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">5</span></code>: Opus Radio 107.8 (Classical)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">6</span></code>: NEON 91.5 (Pop)</p></li>
 </ul>
 </li>
 <li><p><code class="docutils literal notranslate"><span class="pre">mod.MusicParams.Radio_Biome</span></code>: If set to channel 4, this is used to select which biome’s radio station to queue tracks from. The tracks may not necessarily be from the country or region listed in the biome name, but rather are simply the tracks you hear in radios in maps set in these biomes. You have access to the following biomes:</p>
@@ -293,25 +293,320 @@ Spawnable objects are restricted by map to objects that already exist in that ma
 <li><p><code class="docutils literal notranslate"><span class="pre">6</span></code>: Turkmenistan</p></li>
 </ul>
 </li>
-<li><p><code class="docutils literal notranslate"><span class="pre">mod.MusicParams.QueueTrackNumber</span></code>: Select which track to add next in the queue. The queue is empty by default, and no track will play until you queue up tracks. Here are the track lengths of each station as of Season 3 (a station that has 17 tracks are indexed 0 through 16):</p>
+<li><p><code class="docutils literal notranslate"><span class="pre">mod.MusicParams.QueueTrackNumber</span></code>: Select which track to add next in the queue. The queue is empty by default, and no track will play until you queue up tracks. Here are the track lengths of each station as of Season 5 (a station that has 24 tracks is indexed 0 through 23):</p>
 <ul>
-<li><p>Channel 0: 17 tracks</p></li>
-<li><p>Channel 1: 18 tracks</p></li>
-<li><p>Channel 2: 10 tracks</p></li>
-<li><p>Channel 3: 2 tracks</p></li>
+<li><p>Channel 0: 24 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>Blazed And Emboldened</p></li>
+<li><p>Break It Up</p></li>
+<li><p>Chamber Spirits</p></li>
+<li><p>Dark Fantasy</p></li>
+<li><p>Erykah Taught Us</p></li>
+<li><p>Show Em What You Got</p></li>
+<li><p>Champion Way</p></li>
+<li><p>Play For The Court</p></li>
+<li><p>Rise Of The Unknown</p></li>
+<li><p>Stadium Swag</p></li>
+<li><p>Tapes</p></li>
+<li><p>Time Tested</p></li>
+<li><p>Spilling Tea</p></li>
+<li><p>Push The Dream</p></li>
+<li><p>Occupied City</p></li>
+<li><p>My Kick Is Your Kick</p></li>
+<li><p>Beat Is Thumping</p></li>
+<li><p>A Racing Mind</p></li>
+<li><p>Beuty In The Bounce</p></li>
+<li><p>Borough Love</p></li>
+<li><p>Grey Streets</p></li>
+<li><p>Built From Nothing</p></li>
+<li><p>Groovy Cats</p></li>
+<li><p>Ridim Walk</p></li>
+</ol>
+</li>
+<li><p>Channel 1: 26 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>Action Metal</p></li>
+<li><p>Brutal Ways</p></li>
+<li><p>A Duel</p></li>
+<li><p>Burning Sky</p></li>
+<li><p>Elephant Gun</p></li>
+<li><p>Fired Up</p></li>
+<li><p>High School House Party</p></li>
+<li><p>Lifted</p></li>
+<li><p>Lionheart</p></li>
+<li><p>Stop And Go</p></li>
+<li><p>The Lone Star March</p></li>
+<li><p>Underscore</p></li>
+<li><p>Velocity</p></li>
+<li><p>Top Notch</p></li>
+<li><p>Spit And Sawdust</p></li>
+<li><p>Power Surge</p></li>
+<li><p>Mission Accomplished</p></li>
+<li><p>King Of Fools</p></li>
+<li><p>I Am Back</p></li>
+<li><p>0800 Hrs Cycle Courrier</p></li>
+<li><p>Kiss The Brass Ring</p></li>
+<li><p>Amperage</p></li>
+<li><p>Mud Fight</p></li>
+<li><p>Stand Off</p></li>
+<li><p>Through The Thunder And Lightning</p></li>
+<li><p>Zoom Juice</p></li>
+</ol>
+</li>
+<li><p>Channel 2: 19 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>Battlefield One</p></li>
+<li><p>Brooklyn</p></li>
+<li><p>Frostbite Pillars</p></li>
+<li><p>Zip Line</p></li>
+<li><p>MEC Theme</p></li>
+<li><p>Golmud Railway</p></li>
+<li><p>Tirailleur</p></li>
+<li><p>The Four Horsemen</p></li>
+<li><p>Tajikistan</p></li>
+<li><p>Snowy Mountains</p></li>
+<li><p>Propaganda</p></li>
+<li><p>Prelude To A Lost Cause Chamber</p></li>
+<li><p>Hardline Main Theme</p></li>
+<li><p>BF6 Theme Classic Suite</p></li>
+<li><p>BF6 Theme</p></li>
+<li><p>Avanti Savoia</p></li>
+<li><p>Battlefield Theme Chamber</p></li>
+<li><p>Hangar 21</p></li>
+<li><p>Metal Frenzy</p></li>
+</ol>
+</li>
+<li><p>Channel 3: 9 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>The Only Way</p></li>
+<li><p>The Man With Red Hair</p></li>
+<li><p>Senorita</p></li>
+<li><p>Old Flames</p></li>
+<li><p>Hot Havana Nights</p></li>
+<li><p>Happy Times</p></li>
+<li><p>Estas Listo Para Ello</p></li>
+<li><p>Corazon Desnudo</p></li>
+<li><p>Callajero</p></li>
+</ol>
+</li>
 <li><p>Channel 4: Biome-specific:</p>
 <ul>
-<li><p>Biome 0: 18 tracks</p></li>
-<li><p>Biome 1: 16 tracks</p></li>
-<li><p>Biome 2: 16 tracks</p></li>
-<li><p>Biome 3: 19 tracks</p></li>
-<li><p>Biome 4: 18 tracks</p></li>
-<li><p>Biome 5: 2 tracks</p></li>
-<li><p>Biome 6: 18 tracks</p></li>
+<li><p>Biome 0: 18 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>Andalusia Funk</p></li>
+<li><p>Braggadocio</p></li>
+<li><p>Cherry Blossom</p></li>
+<li><p>Dream Of Seville</p></li>
+<li><p>Easy Come Easy Go</p></li>
+<li><p>Endless Sun</p></li>
+<li><p>Flamenco</p></li>
+<li><p>Leaving Our Land</p></li>
+<li><p>Old Tales</p></li>
+<li><p>Rosita</p></li>
+<li><p>Salsa</p></li>
+<li><p>Splendour</p></li>
+<li><p>Too Hot To Walk</p></li>
+<li><p>Toujours</p></li>
+<li><p>Vista Grande</p></li>
+<li><p>A Refrain From Spain</p></li>
+<li><p>Iberian Landscape</p></li>
+<li><p>Ritmo Del Playa</p></li>
+</ol>
+</li>
+<li><p>Biome 1: 16 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>Arabian Sun Bleach</p></li>
+<li><p>Arabian Sun Bleach (Version 2)</p></li>
+<li><p>Azerbaijanian Song</p></li>
+<li><p>Bride</p></li>
+<li><p>Desert Landscape</p></li>
+<li><p>Folk Dance</p></li>
+<li><p>Greenlands</p></li>
+<li><p>Kandahar</p></li>
+<li><p>Kazaakh</p></li>
+<li><p>Kyrgyzstan</p></li>
+<li><p>Leila Gul</p></li>
+<li><p>Rainfall In Kashmir</p></li>
+<li><p>Rainfall In Kashmir (Version 2)</p></li>
+<li><p>Samarkand</p></li>
+<li><p>Samarkand (Version 2)</p></li>
+<li><p>Silk Road</p></li>
+</ol>
+</li>
+<li><p>Biome 2: 16 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>Arab Lands</p></li>
+<li><p>Calling The Spirits</p></li>
+<li><p>Camel Trail</p></li>
+<li><p>Essaouira</p></li>
+<li><p>Fire Drum</p></li>
+<li><p>Funk Slice</p></li>
+<li><p>Indian Sunrise</p></li>
+<li><p>Lost Mans Lane</p></li>
+<li><p>Makam</p></li>
+<li><p>Malhun Festival</p></li>
+<li><p>Moresque</p></li>
+<li><p>Oud Mirage</p></li>
+<li><p>Paris Collage</p></li>
+<li><p>Shore</p></li>
+<li><p>Touareg</p></li>
+<li><p>Tum Aagoe</p></li>
+</ol>
+</li>
+<li><p>Biome 3: 19 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>Beach Van</p></li>
+<li><p>Blurred Is The Word</p></li>
+<li><p>Broken Teeth</p></li>
+<li><p>Commodus</p></li>
+<li><p>Growling Sax Surf</p></li>
+<li><p>Pleazer Teazer</p></li>
+<li><p>Psycho Surf Squad</p></li>
+<li><p>Saint Elmos Diary</p></li>
+<li><p>Surfer Ali</p></li>
+<li><p>Surfin Werewolf</p></li>
+<li><p>Surf Rumble</p></li>
+<li><p>Surf Surf Surf</p></li>
+<li><p>Surf It Up</p></li>
+<li><p>Surf The Wave</p></li>
+<li><p>The Big Blue</p></li>
+<li><p>Westlife</p></li>
+<li><p>Wild One</p></li>
+<li><p>Surf The Surf</p></li>
+<li><p>Yeah The One</p></li>
+</ol>
+</li>
+<li><p>Biome 4: 18 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>4 AM</p></li>
+<li><p>A Quick One</p></li>
+<li><p>Big Apple Jam</p></li>
+<li><p>Bossman</p></li>
+<li><p>Broadyway</p></li>
+<li><p>Champagne Bubbles</p></li>
+<li><p>Feels Like A Holiday</p></li>
+<li><p>Funky Africa</p></li>
+<li><p>Glimpse The Dawn</p></li>
+<li><p>Hitchens</p></li>
+<li><p>Kingpin</p></li>
+<li><p>Make A Man</p></li>
+<li><p>Monkey Funk</p></li>
+<li><p>NYC Streets</p></li>
+<li><p>Psych Rock Vibe</p></li>
+<li><p>Squid Game</p></li>
+<li><p>Sure Shot</p></li>
+<li><p>Two AM</p></li>
+</ol>
+</li>
+<li><p>Biome 5: 2 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>MEC Theme</p></li>
+<li><p>BFMC</p></li>
+</ol>
+</li>
+<li><p>Biome 6: 18 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>A New Dawn</p></li>
+<li><p>Beirut Heartbreak</p></li>
+<li><p>Deep Middle East</p></li>
+<li><p>Deli Crazy</p></li>
+<li><p>Desert Drum</p></li>
+<li><p>Eastern Chafla</p></li>
+<li><p>Elegance</p></li>
+<li><p>Fatima’s Lullaby</p></li>
+<li><p>Funky Hassan</p></li>
+<li><p>Hayat</p></li>
+<li><p>I Love You</p></li>
+<li><p>Istanbul</p></li>
+<li><p>Izmir Intrigue</p></li>
+<li><p>Jamaal Jam</p></li>
+<li><p>Lost Magnificence</p></li>
+<li><p>Mardin Express</p></li>
+<li><p>Naliah Moves</p></li>
+<li><p>Roads Of Rhodes</p></li>
+</ol>
+</li>
 </ul>
 </li>
-<li><p>Channel 5: 32 tracks</p></li>
-<li><p>Channel 6: 15 tracks</p></li>
+<li><p>Channel 5: 50 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>Beethoven - Sonata For Cello And Piano No. 4</p></li>
+<li><p>Beethoven - String Quartet No. 11 In F Minor</p></li>
+<li><p>Brahms - Hungarian Dance No. 5 - Allegro</p></li>
+<li><p>Brahms - Scherzo In C Minor</p></li>
+<li><p>Brahms - Sonata For Violin And Piano No. 2</p></li>
+<li><p>Chopin - Nocturne No. 19 In E Minor</p></li>
+<li><p>Debussy - La Mer Play Of The Waves</p></li>
+<li><p>Dvorak - Slavonic Dances Op. 46 No. 8 In G Minor</p></li>
+<li><p>Handel - Music For The Royal Fireworks</p></li>
+<li><p>Handel - Water Music Suite</p></li>
+<li><p>Scarlatti - Concerto For Strings In F Minor</p></li>
+<li><p>Schumann - 5 Stucke Im Volkston Op. 102</p></li>
+<li><p>Wagenseil - Sinfonia In D Major</p></li>
+<li><p>Weber - The Ruler Of The Spirits - Overture</p></li>
+<li><p>Zimmermann - Sinfonia In C Major - Finale</p></li>
+<li><p>Bach - Ave Maria Prelude No. 1</p></li>
+<li><p>Bach - English Suite No. 2 In A Minor Sarabande</p></li>
+<li><p>Beethoven - Piano Sonata No. 14 In C Sharp Minor</p></li>
+<li><p>Faure - Requiem Op. 48 Introitus</p></li>
+<li><p>Mozart - Piano Concerto No. 21 Elvira Madigan</p></li>
+<li><p>Mahler - Symphony No. 6 In A Minor</p></li>
+<li><p>Tchaikovsky - Piano Concerto No. 1 In B Flat Minor</p></li>
+<li><p>Vivaldi - The Four Seasons Winter Allegro</p></li>
+<li><p>Tchaikovsky - Swan Lake Op. 20 TH12 Act 3 No. 15 Danse De Fiancailles</p></li>
+<li><p>Strauss - Tritsch Tratsch Polka Op. 214</p></li>
+<li><p>Strauss - The Blue Danube Part 1</p></li>
+<li><p>St Paul - Suite Op. 29 No. 2 Jig</p></li>
+<li><p>St Paul - Suite Op. 29 No. 2 Intermezzo Andante</p></li>
+<li><p>Schubert - Symphony No. 5 In B Flat D Allegro Vivace</p></li>
+<li><p>Rachmaninoff - Symphony No. 2 E Minor Op. 27 Allegro Molto</p></li>
+<li><p>Mendelssohn - Four Pieces For String Quartet Op. 81 MWVR351</p></li>
+<li><p>Haydn - Sonata No. 38 In F Major Moderato</p></li>
+<li><p>Haydn - Quartet In Dm Op. 76 Fifths IV Finale</p></li>
+<li><p>Haydn - Quartet In Dm Op. 76 Fifths Allegro</p></li>
+<li><p>Bruch - Violin Concerto No. 1 In G Minor Op. 26 Adagio</p></li>
+<li><p>Brahms - Symphony No. 4 In E Minor Op. 98 Allegro Non Troppo</p></li>
+<li><p>Beethoven - Sonata No. 14 Op. 27 Moonlight Sonata In C Minor</p></li>
+<li><p>Bach - Cello Suite No. 2 Prelude</p></li>
+<li><p>Bach - Arioso</p></li>
+<li><p>Wagner - Ride Of The Valkyries</p></li>
+<li><p>Chopin - Nocturne No. 4 In F Major</p></li>
+<li><p>Debussy - La Mer Dialogue Of The Wind And The Sea</p></li>
+<li><p>Debussy - La Mer From Dawn Till Noon On The Sea</p></li>
+<li><p>Dvorak - Slavonic Dances Op. 46 No. 1 In C Major</p></li>
+<li><p>Dvorak - Symphony No. 9 In E Minor - Allegro</p></li>
+<li><p>Dvorak - Symphony No. 9 In E Minor - Scherzo</p></li>
+<li><p>Mahler - Symphony No. 7 In E Minor</p></li>
+<li><p>Wassenaer - Concerti Armonici No. 1 In G Major</p></li>
+<li><p>Widor - Symphony No. 5 In F Minor Op. 42 No. 1</p></li>
+<li><p>Tchaikovsky - Piano Concerto No. 1 In B Flat Minor Op. 23</p></li>
+</ol>
+</li>
+<li><p>Channel 6: 21 tracks</p>
+<ol class="arabic simple" start="0">
+<li><p>City Night Drive</p></li>
+<li><p>Dark Streak</p></li>
+<li><p>Groove Mirage</p></li>
+<li><p>Peach Fuzz</p></li>
+<li><p>Electric Feeling</p></li>
+<li><p>Fame Game</p></li>
+<li><p>Fever Circuit</p></li>
+<li><p>Fresh Start</p></li>
+<li><p>Hearts On Fire</p></li>
+<li><p>Jump Jump</p></li>
+<li><p>Moments With Friends</p></li>
+<li><p>Pose For The Flash</p></li>
+<li><p>Split Vote</p></li>
+<li><p>Rise Together</p></li>
+<li><p>Mind Motivation</p></li>
+<li><p>Kiss Love Repeat</p></li>
+<li><p>Breathe You In</p></li>
+<li><p>All In Favor</p></li>
+<li><p>Clusters Of Joy</p></li>
+<li><p>Horizon</p></li>
+<li><p>Laser Cycle Launch Party</p></li>
+</ol>
+</li>
 </ul>
 </li>
 <li><p><code class="docutils literal notranslate"><span class="pre">mod.MusicParams.Radio_ContinueQueueOnTrackEnd</span></code>: If 1, when the current song is done, the next queued song will start. If 0, the radio will auto-stop. Playing the radio again after a song ends will play the next queued song.</p></li>

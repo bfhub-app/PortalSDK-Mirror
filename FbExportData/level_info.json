@@ -153,5 +153,10 @@
         "budget": {
             "physicsCostMax": 0
         }
+    },
+    "MP_Dough": {
+        "budget": {
+            "physicsCostMax": 0
+        }
     }
 }
